@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="SuiteName">
+    <parameter name="browser" value="chrome" />
+     <parameter name="baseUrl" value="https://practicetestautomation.com/" />
+<!--    <parameter name="baseUrl" value="https://google.com" />-->
+    <test name="TestName">
+        <groups>
+            <run>
+                <!--
+                -->
+            </run>
+        </groups>
+
+        <classes>
+             <class name="com.summerpractice.tests.Login" />
+<!--            <class name="com.summerpractice.tests.FirstTest" />-->
+        </classes>
+    </test>
+</suite>
